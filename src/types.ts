@@ -16,7 +16,8 @@ export type ScreenType =
   | 'profile'
   | 'notifications'
   | 'care_schedule'
-  | 'settings';
+  | 'settings'
+  | 'farmer_benefits';
 
 export interface PlantItem {
   id: string;

@@ -14,6 +14,7 @@ import { CareScheduleModal } from './components/CareScheduleModal';
 import { NotificationModal } from './components/NotificationModal';
 import { SettingsScreen } from './components/SettingsScreen';
 import { WeatherCard } from './components/WeatherCard';
+import { BenefitsDashboard } from './components/government-benefits/BenefitsDashboard';
 
 // i18n + weather
 import { useLanguage } from './hooks/useLanguage';
@@ -310,6 +311,7 @@ export const App: React.FC = () => {
       case 'diagnosis':         return selectedDisease.name;
       case 'profile':           return T.profile_title;
       case 'settings':          return T.settings_title;
+      case 'farmer_benefits':   return 'Farmer Benefits Hub';
       default:                  return 'Flora';
     }
   };
@@ -427,6 +429,14 @@ export const App: React.FC = () => {
               onWeatherEnable={weather.enable}
               onWeatherDisable={weather.disable}
               onBack={handleBack}
+            />
+          )}
+
+          {/* ── Farmer Benefits Hub – new screen ─────────────────────── */}
+          {currentScreen === 'farmer_benefits' && (
+            <BenefitsDashboard
+              userId={user?.id ?? null}
+              onLoginPrompt={() => navigateTo('login')}
             />
           )}
         </main>

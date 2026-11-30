@@ -10,6 +10,7 @@ import {
   Sprout,
   Droplets,
   HelpCircle,
+  Landmark,
 } from 'lucide-react';
 
 interface NavigationProps {
@@ -251,6 +252,19 @@ export const DesktopSidebar: React.FC<NavigationProps> = ({
         >
           <User className="w-5 h-5" />
           <span>Profile & Stats</span>
+        </button>
+
+        {/* ── Farmer Benefits Hub – additive item only ───────────────── */}
+        <button
+          onClick={() => setScreen('farmer_benefits')}
+          className={`flex items-center gap-3 w-full p-3 rounded-xl text-sm font-medium transition-all cursor-pointer ${
+            currentScreen === 'farmer_benefits'
+              ? 'bg-[#8ba870] text-[#0d2000] font-semibold shadow-sm'
+              : 'text-[#44483e] hover:bg-[#f2f4f1] hover:text-[#191c1b]'
+          }`}
+        >
+          <Landmark className="w-5 h-5" />
+          <span>Farmer Benefits</span>
         </button>
       </nav>
 

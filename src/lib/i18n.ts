@@ -38,6 +38,7 @@ export interface Translations {
   nav_watering: string;
   nav_notifications: string;
   nav_dashboard: string;
+  nav_farmerBenefits: string;
   // Splash
   splash_getStarted: string;
   splash_haveAccount: string;
@@ -401,6 +402,7 @@ const en: Translations = {
   settings_version: 'Version 1.0.0',
   settings_chooseLanguage: 'Choose Language',
   settings_saved: 'Settings saved!',
+  nav_farmerBenefits: 'Farmer Benefits',
 };
 
 // ─── Tamil ───────────────────────────────────────────────────────────────────
@@ -593,6 +595,7 @@ const ta: Translations = {
   settings_version: 'பதிப்பு 1.0.0',
   settings_chooseLanguage: 'மொழியை தேர்ந்தெடுக்கவும்',
   settings_saved: 'அமைப்புகள் சேமிக்கப்பட்டன!',
+  nav_farmerBenefits: 'விவசாயி நலன்கள்',
 };
 
 // ─── Hindi ────────────────────────────────────────────────────────────────────
@@ -785,6 +788,7 @@ const hi: Translations = {
   settings_version: 'संस्करण 1.0.0',
   settings_chooseLanguage: 'भाषा चुनें',
   settings_saved: 'सेटिंग्स सहेजी गई!',
+  nav_farmerBenefits: 'किसान लाभ',
 };
 
 // ─── French ───────────────────────────────────────────────────────────────────
@@ -977,6 +981,7 @@ const fr: Translations = {
   settings_version: 'Version 1.0.0',
   settings_chooseLanguage: 'Choisir la langue',
   settings_saved: 'Paramètres sauvegardés!',
+  nav_farmerBenefits: 'Aides aux agriculteurs',
 };
 
 // ─── Spanish ──────────────────────────────────────────────────────────────────
@@ -1169,6 +1174,7 @@ const es: Translations = {
   settings_version: 'Versión 1.0.0',
   settings_chooseLanguage: 'Elegir idioma',
   settings_saved: '¡Ajustes guardados!',
+  nav_farmerBenefits: 'Beneficios para agricultores',
 };
 
 // ─── Language registry ────────────────────────────────────────────────────────
